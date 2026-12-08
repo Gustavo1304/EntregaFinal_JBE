@@ -1,0 +1,24 @@
+GET http://localhost:8080/terapias/categoria/Relajacion
+
+###
+POST http://localhost:8080/terapias
+Content-Type: application/json
+
+{
+    "nombre": "Terapia de prueba",
+    "precio": 19.99,
+    "stock": 10,
+    "categoria": "Relajacion"
+}
+
+
+###
+put http://localhost:8080/terapias/1
+Content-Type: application/json
+
+{
+    "nombre": "Terapia avanzada",
+    "precio": 25.99,
+    "stock": 5,
+    "categoria": "Sanacion"
+}
